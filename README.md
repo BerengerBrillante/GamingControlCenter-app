@@ -222,7 +222,7 @@ You do not have to leave your game to change a setting. Pull down the quick sett
 
 | | |
 |---|---|
-| **Android** | 8.0 or later |
+| **Android** | 8.0 for basic functions | Android 13 for proper advanced functions.
 | **System access** | PService (already on AYN and Retroid consoles), or [Shizuku](https://shizuku.rikka.app/), or root |
 | **Tested on** | AYN Thor, AYN Odin 2, Retroid Pocket 5 |
 
